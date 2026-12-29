@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Game VFX Lab | 2Dだけで描くゲームエフェクト</title>
+<meta name="description" content="3Dを使わず、WebGL2の2D描画だけで作ったゲームエフェクト12種。触って遊べて、途中の絵からしくみが分かります。">
+<meta property="og:title" content="Game VFX Lab">
+<meta property="og:description" content="Game effects drawn in pure 2D. No 3D meshes, no camera, no image files.">
+<meta property="og:image" content="https://kumi0708.github.io/game-vfx-lab/docs/images/hero.webp">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307090f'/%3E%3Cpath d='M5 23C10 12 18 8 28 7 22 18 15 23 5 23z' fill='%23c07bff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main id="app">
+  <section id="stage"><canvas id="c" tabindex="0"></canvas>
+    <header><h1 id="title"></h1><p id="sub"></p></header>
+    <p id="hint"></p><p id="msg" role="status"></p>
+    <div id="bar"><button id="replay"></button><button id="pause"></button><button id="hide"></button></div>
+  </section>
+  <aside id="panel"></aside>
+  <nav id="strip"></nav>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
